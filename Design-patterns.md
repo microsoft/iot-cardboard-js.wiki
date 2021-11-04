@@ -3,7 +3,7 @@ There are a few main design pattern decisions behind `iot-cardboard-js` aka _car
 
 > Note: This diagram does **not** capture all of the interfaces and concepts behind the codebases' design.  It's instead meant as an example to illustrate the interaction between certain concepts.
 
-![Card / Interface / Adapter diagram](https://github.com/microsoft/iot-cardboard-js/blob/cocrowle-cardboard-docs/docs/img/cardboard_interface_diagram.png)
+![Card / Interface / Adapter diagram](https://github.com/microsoft/iot-cardboard-js/blob/main/docs/img/cardboard_interface_diagram.png)
 
 
 # Adapters
