@@ -20,6 +20,7 @@ This project is developed using Storybook - an open source tool for building UI 
 |----|-------|
 |`build`|Bundles library with rollup.js|
 |`storybook`|Starts Storybook UI component explorer|
+|`generate <card_name>`|Creates template files for new card|
 |`test`| Run jest test suite|
 |`test:watch`| Run tests in hot-reloading *watch* mode|
 |`lint`| Formats code to conform to *prettier* and *stylelint* format|
