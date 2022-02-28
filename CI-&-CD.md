@@ -1,3 +1,4 @@
+# Continuous integration & continuous delivery
 ## Merge guidelines
 ### Main branch @beta
 All pull requests merged into the `main` branch should be done so using a **squash and merge** commit.  If you're the contributor who approves the squash and merge, be sure to author a commit message using these [these guidelines](https://www.conventionalcommits.org/en/v1.0.0/#summary).  The merge message will be parsed in order to determine the next semantic version.
