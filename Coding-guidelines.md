@@ -1,5 +1,5 @@
 # Using SVGs in Cardboard
-There are three methods for using an SVG image in a React component.  The recommended pattern is to use the Fluent UI [Image](https://developer.microsoft.com/en-us/fluentui#/controls/web/image) component. Refer to the [SvgTest](https://github.com/microsoft/iot-cardboard-js/tree/main/src/Components/SvgTest) component for usage details.  
+There are three methods for using an SVG image in a React component.  The recommended pattern is to use the Fluent UI [Image](https://developer.microsoft.com/en-us/fluentui#/controls/web/image) component. Refer to the [Svg Test Story](https://github.com/microsoft/iot-cardboard-js/tree/main/src/Components/TestStories/SvgTest.stories.tsx) component for usage details.  
 
 Example:
 
