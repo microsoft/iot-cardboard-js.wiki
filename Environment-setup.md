@@ -15,6 +15,19 @@ This project is developed using Storybook - an open source tool for building UI 
 
 > Note: If you have any questions about setting up your hosts file, configuring your development secrets, or any other local development setup issues, please post in the Q&A forum [here](https://github.com/microsoft/iot-cardboard-js/discussions/categories/q-a)
 
+## Node version
+We currently use the following versions
+- npm - 8.5.1
+- node - 14.19
+
+How to upgrade NPM using powershell
+```powershell
+Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force
+npm install -g npm-windows-upgrade
+npm-windows-upgrade
+```
+Select the version you want to use and hit enter.
+
 ## Important npm scripts
 |Command (prefix with `npm run`)|Effect|
 |----|-------|
