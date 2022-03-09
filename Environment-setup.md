@@ -17,16 +17,8 @@ This project is developed using Storybook - an open source tool for building UI 
 
 ## Node version
 We currently use the following versions
-- npm - 8.5.1
-- node - 14.19
-
-How to upgrade NPM using powershell
-```powershell
-Set-ExecutionPolicy Unrestricted -Scope CurrentUser -Force
-npm install -g npm-windows-upgrade
-npm-windows-upgrade
-```
-Select the version you want to use and hit enter.
+- node - 14.19 - [download](https://nodejs.org/download/release/v14.19.0/)
+- npm - 8.3.1 - (upgrade from default v6 that comes with node using `npm install -g npm@8.3.1`)
 
 ## Important npm scripts
 |Command (prefix with `npm run`)|Effect|
