@@ -1,0 +1,1 @@
+TODO add details on versioning 3DScenesConfiguration.schema.json & auto-generated types
