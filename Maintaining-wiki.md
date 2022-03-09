@@ -3,6 +3,7 @@ This project uses [github-wiki-sidebar](https://github.com/adriantanasa/github-w
 Wiki pages which include a `~` will be broken grouped.  For example, the pages:
 
 `Coding guidelines~SVG imports`
+
 `Coding guidelines~Schema management`
 
 Will generate the following in the custom sidebar:
