@@ -66,6 +66,10 @@ const LOC_KEYS = {
     notificationLabel: `${ROOT_LOC}.notificationLabel`,
     notificationPlaceholder: `${ROOT_LOC}.notificationPlaceholder`
 };
+...
+<Text styles={{ root: { color: theme.palette.neutralSecondary } }}>
+    {t(LOC_KEYS.notice)}
+</Text>
 ```
 
 ### Tests
