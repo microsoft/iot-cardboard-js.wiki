@@ -2,19 +2,21 @@ We use `prettier` for code formatting. It should auto format on save. If it's no
 We use `eslint` for code quality. You shouldn't need to do anything here but if it complains, you can run `npm run lint` and it should auto fix most things.
 We use Storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
 
-### File structures
+### File structure
 - Adapters - data connectors
 - Components - React components
-- Cards - older react components
-- Models - types and constants for 3D models
+- Cards - older react components [deprecated]
+- Models - types and constants for 3D models and the JSON files for 3D
 - Pages - the high level apps/pages that we export to consumers
 - Resources - localization
-- Theming - 
+- Theming - color palettes and theme definitions
+
+Under Components, the root files should be the component that is used in the app. Any subcomponents that are very specific to your component should go in an `Internals` folder. Look at [ADT3DSceneBuilder](https://github.com/microsoft/iot-cardboard-js/blob/3f82c72f133217d933c89913a6156cedc1f8c016/src/Components/ADT3DSceneBuilder) as an example since it's a pretty big component.
 
 ### Patterns
 A few general patterns we follow in the code
 - We default export components at the bottom of the file
-- No hard coded strings in components, localize everything. Use the `useTranslation` hook and call `t('string name')` to get your resource from the [translation.json](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Resources/Locales/en/translation.json)
+- No hard coded display strings in components, localize everything. Use the `useTranslation` hook and call `t('string name')` to get your resource from the [translation.json](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Resources/Locales/en/translation.json)
 - We use `BaseComponent` in our components only when the component might need to be used as a standalone component outside of the main tree. If it's specific to the 3D work, then it doesn't need it. As a general rule, only wrap components in `BaseComponent` if it's at the root of the `Components` folder. Things in `Internals` should not be wrapped.
 - Bias towards using Fluent UI components over building using raw <button> or <input> elements.
 - Styles should use the theme provided by the `useTheme` hook and you can look at `theme.palette` or `theme.semanticColors` to get your colors. This is important as we should NOT have any hard coded colors in the code since that will break when the theme is changed.
