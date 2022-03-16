@@ -49,6 +49,25 @@ Example:
  */
 ```
 
+### Localizations
+Every string in the UI needs to have a localized string. They are stored in [Locales/en/translation.json](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Resources/Locales/en/translation.json#L16)
+You can nest objects in that translation file like `{"3DSceneBuilder":{"SubComponent":{"MyString":"display string here"}}}`
+You can access those strings in the component using the `useLocalization` and then calling the `t()` function with the string key (ex: `3DSceneBuilder.SubComponent.MyString`)
+
+A new pattern that we are starting to adopt is to pull out localization strings to a common spot at the top of each component to make it easier to find them and see all the resources a component uses. Example: [StatesTab](https://github.com/microsoft/iot-cardboard-js/blob/msnyder-statestab/src/Components/ADT3DSceneBuilder/Internal/Behaviors/Internal/StatesTab.tsx)
+
+```ts
+const ROOT_LOC = '3dSceneBuilder.behaviorAlertForm';
+const LOC_KEYS = {
+    colorPickerLabel: `${ROOT_LOC}.colorPickerLabel`,
+    expressionLabel: `${ROOT_LOC}.expressionLabel`,
+    expressionPlaceholder: `${ROOT_LOC}.expressionPlaceholder`,
+    notice: `${ROOT_LOC}.notice`,
+    notificationLabel: `${ROOT_LOC}.notificationLabel`,
+    notificationPlaceholder: `${ROOT_LOC}.notificationPlaceholder`
+};
+```
+
 ### Tests
 - In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
 - File names - include `local` for stories that talk to real data
