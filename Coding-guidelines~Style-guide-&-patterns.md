@@ -52,8 +52,8 @@ Example:
 ### Tests
 - In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
 - File names - include `local` for stories that talk to real data
-   - use `MyComponent.stories.tsx` for mocked out stories
-   - use `MyComponent.stories.local.tsx` for stories that call out to APIs
+   - use `MyComponent.stories.tsx` for mocked out stories (ex: [BlobDropdown](https://github.com/microsoft/iot-cardboard-js/blob/13494c851f1147e2353639322b7ad2268491bbec/src/Components/BlobDropdown/BlobDropdown.stories.tsx#L1)
+   - use `MyComponent.stories.local.tsx` for stories that call out to APIs (example: [BlobDropdown]([BlobDropdown](https://github.com/microsoft/iot-cardboard-js/blob/13494c851f1147e2353639322b7ad2268491bbec/src/Components/BlobDropdown/BlobDropdown.stories.tsx#L1))
 - Every component should have a story no matter how small.
 - Every story will get a baseline visual test through Chromatic, you'll have to accept changes to the baseline when you raise the PR.
 - If you want particular conditions to get a snapshot test added, you can use the `play` feature to orchestrate interactions with the UI. See [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) for examples of what you can do here.
