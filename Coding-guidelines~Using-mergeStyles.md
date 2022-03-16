@@ -74,5 +74,43 @@ Third, we see the actual style function. Notice that we memoize this function so
 
 Example:
 
-`export const formStyles = mergeStyleSets({mystyle:{width:100})`
+```ts
+export const formStyles = mergeStyleSets({mystyle:{width:100})
+```
+```
+export const getStyles = memoizeFunction((theme: Theme) => {
+    return mergeStyleSets({
+        checkbox: [classNames.checkbox, { marginRight: 8 } as IStyle],
+    })
+});
+```
+Since we don't yet define interfaces for the return types, when we want a new style/class, you can simply add that property to the object and define it's styles. One thing to notes is that you can't nest objects here. They have to just be a single level. But you _can_ still use selectors for any class by using the `selectors` property (which is deprecated) OR by simply using the corresponding property name. 
 
+```ts
+icon: [
+    classNames.icon,
+    {
+        marginRight: 8,
+        fontSize: StyleConstants.icons.size16,
+        '& :hover': { color: 'red' }
+    } as IStyle
+]
+```
+
+Now, you'll notice that each object has been cast `as IStyle` this helps gives you intellisense since the `mergeStyles` function doesn't know the type of object you're giving it. Alternatively, you could define an interface for your styles object and each property would be of type `IStyle`, then it will automatically figure that out for you. 
+
+Example
+```ts
+export interface ICardStyles {
+    /**
+     * Style set for Card Frame
+     */
+    root: IStyle;
+    /**
+     * Style set for card title more(View More) button
+     */
+    cardTitleActionButton: IStyle;
+}
+```
+
+The next thing you might notice is that each property is actually an array. So this is where things get interesting. You can either pass the IStyle directly to the property OR you can pass an Array of things. If you pass a string, that is used as the class name we defined earlier with the `classNames` object. If you pass multiple objects then they get combined. You can see a complex example of this notation in the Fluent UI code base for the [Pivot control](https://github.com/microsoft/fluentui/blob/3dbb57b1e6940df2d4039f61a35d961bcb8560c3/packages/react/src/components/Pivot/Pivot.styles.ts). For our purposes, we will always pass the name and an object. Note: you would mostly want to use the additional objects to conditionally style something based on the props passed in.
