@@ -3,6 +3,7 @@
   * [Design patterns](./Design-patterns)
   * [Continuous delivery](./Continuous-delivery)
   * Coding guidelines
+    * [My page](./Coding-guidelines~SVG-imports)
     * [SVG imports](./Coding-guidelines~SVG-imports)
     * [Schema management](./Coding-guidelines~Schema-management)
   * [Maintaining wiki](./Maintaining-wiki)
