@@ -18,6 +18,7 @@ A few general patterns we follow in the code
 - We default export components at the bottom of the file
 - No hard coded display strings in components, localize everything. Use the `useTranslation` hook and call `t('string name')` to get your resource from the [translation.json](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Resources/Locales/en/translation.json)
 - We use `BaseComponent` in our components only when the component might need to be used as a standalone component outside of the main tree. If it's specific to the 3D work, then it doesn't need it. As a general rule, only wrap components in `BaseComponent` if it's at the root of the `Components` folder. Things in `Internals` should not be wrapped.
+- There should only be 1 component per file. If you have sub components, pull them out to their own file
 - Bias towards using Fluent UI components over building using raw <button> or <input> elements.
 - Styles should use the theme provided by the `useTheme` hook and you can look at `theme.palette` or `theme.semanticColors` to get your colors. This is important as we should NOT have any hard coded colors in the code since that will break when the theme is changed.
 - If for some reason you still need a custom color. Please add it as a constant in the `Palette.ts` file so it's in one place and we can audit the app at some point.
