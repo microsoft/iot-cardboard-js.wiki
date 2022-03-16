@@ -1,0 +1,31 @@
+We use `prettier` for code formatting. It should auto format on save. If it's not, make sure you set it as your default formatter.
+We use storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
+
+### File divisions
+- Component in one file (`MyComponent.tsx`)
+- Styles in separate file (`MyComponent.styles.ts`)
+- Types/interfaces in a separate file (`MyComponent.types.ts`)
+
+### Styling
+We are moving away from SCSS and towards the [mergeStyles](https://www.npmjs.com/package/@fluentui/merge-styles) package from Fluent. All new components should be using the mergeStyles format for styling and not SCSS. For an example of how to do this you can look at `CardboardListItem` ([here](https://github.com/microsoft/iot-cardboard-js/blob/0bd91ec0389febca2af40dcd592ab0ad9152d107/src/Components/CardboardList/CardboardListItem.tsx))
+
+### Comments
+All exported functions and components should have public comments with arguments annotated using JS Comment notation
+Example:
+```ts
+ /**
+ * Gets a decorator that wraps the story with the global theme & localization controls
+ * <T> is the type for the props of the component
+ * @param cardStyle Styles for the wrapping component around the story control
+ * @returns Decorator for the story to wrap the control being tested.
+ */
+```
+
+### Patterns
+A few general patterns we follow in the code
+- We default export components at the bottom of the file
+- We use `BaseComponent` in our components only when the component might need to be used as a standalone component outside of the main tree. If it's specific to the 3D work, then it doesn't need it.
+- Styles should use the theme provided by the `useTheme` hook and you can look at `theme.palette` or `theme.semanticColors` to get your colors. This is important as we should NOT have any hard coded colors in the code since that will break when the theme is changed.
+- If for some reason you still need a custom color. Please add it as a constant in the `Palette.ts` file so it's in one place and we can audit the app at some point.
+- Test decorators can be used to wrap all the components in a test file so you don't have to copy over and over. Currently, `CardboardList` and [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) have some of the more robust tests in the repo so you can look there for examples of how to use storybook
+- Maybe a bit OCD but sort your props, imports and style properties alphabetically. It's just nice on the eyes.
