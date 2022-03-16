@@ -9,6 +9,7 @@ We use Storybook for testing and Chromatic for snapshot validations. All tests n
 
 ### Styling
 We are moving away from SCSS and towards the [mergeStyles](https://www.npmjs.com/package/@fluentui/merge-styles) package from Fluent. All new components should be using the mergeStyles format for styling and not SCSS. For an example of how to do this you can look at `CardboardListItem` ([here](https://github.com/microsoft/iot-cardboard-js/blob/0bd91ec0389febca2af40dcd592ab0ad9152d107/src/Components/CardboardList/CardboardListItem.tsx))
+See more details for this on the [Using mergeStyles](./Coding-guidelines~Using-mergeStyles)
 
 ### Comments
 All exported functions and components should have public comments with arguments annotated using JS Comment notation
