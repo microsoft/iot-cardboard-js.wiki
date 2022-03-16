@@ -1,5 +1,7 @@
 We use `prettier` for code formatting. It should auto format on save. If it's not, make sure you set it as your default formatter.
+
 We use `eslint` for code quality. You shouldn't need to do anything here but if it complains, you can run `npm run lint` and it should auto fix most things.
+
 We use Storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
 
 ### File structure
@@ -49,6 +51,9 @@ Example:
 
 ### Tests
 - In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
+- File names - include `local` for stories that talk to real data
+   - use `MyComponent.stories.tsx` for mocked out stories
+   - use `MyComponent.stories.local.tsx` for stories that call out to APIs
 - Every component should have a story no matter how small.
 - Every story will get a baseline visual test through Chromatic, you'll have to accept changes to the baseline when you raise the PR.
 - If you want particular conditions to get a snapshot test added, you can use the `play` feature to orchestrate interactions with the UI. See [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) for examples of what you can do here.
