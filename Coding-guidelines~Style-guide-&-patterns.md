@@ -2,6 +2,26 @@ We use `prettier` for code formatting. It should auto format on save. If it's no
 We use `eslint` for code quality. You shouldn't need to do anything here but if it complains, you can run `npm run lint` and it should auto fix most things.
 We use Storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
 
+### File structures
+- Adapters - data connectors
+- Components - React components
+- Cards - older react components
+- Models - types and constants for 3D models
+- Pages - the high level apps/pages that we export to consumers
+- Resources - localization
+- Theming - 
+
+### Patterns
+A few general patterns we follow in the code
+- We default export components at the bottom of the file
+- No hard coded strings in components, localize everything. Use the `useTranslation` hook and call `t('string name')` to get your resource from the [translation.json](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Resources/Locales/en/translation.json)
+- We use `BaseComponent` in our components only when the component might need to be used as a standalone component outside of the main tree. If it's specific to the 3D work, then it doesn't need it. As a general rule, only wrap components in `BaseComponent` if it's at the root of the `Components` folder. Things in `Internals` should not be wrapped.
+- Bias towards using Fluent UI components over building using raw <button> or <input> elements.
+- Styles should use the theme provided by the `useTheme` hook and you can look at `theme.palette` or `theme.semanticColors` to get your colors. This is important as we should NOT have any hard coded colors in the code since that will break when the theme is changed.
+- If for some reason you still need a custom color. Please add it as a constant in the `Palette.ts` file so it's in one place and we can audit the app at some point.
+- Test decorators can be used to wrap all the components in a test file so you don't have to copy over and over. Currently, `CardboardList` and [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) have some of the more robust tests in the repo so you can look there for examples of how to use storybook
+- Maybe a bit OCD but sort your props, imports and style properties alphabetically. It's just nice on the eyes.
+
 ### File divisions
 - Component in one file (`MyComponent.tsx`)
 - Styles in separate file (`MyComponent.styles.ts`)
@@ -23,15 +43,6 @@ Example:
  * @returns Decorator for the story to wrap the control being tested.
  */
 ```
-
-### Patterns
-A few general patterns we follow in the code
-- We default export components at the bottom of the file
-- We use `BaseComponent` in our components only when the component might need to be used as a standalone component outside of the main tree. If it's specific to the 3D work, then it doesn't need it.
-- Styles should use the theme provided by the `useTheme` hook and you can look at `theme.palette` or `theme.semanticColors` to get your colors. This is important as we should NOT have any hard coded colors in the code since that will break when the theme is changed.
-- If for some reason you still need a custom color. Please add it as a constant in the `Palette.ts` file so it's in one place and we can audit the app at some point.
-- Test decorators can be used to wrap all the components in a test file so you don't have to copy over and over. Currently, `CardboardList` and [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) have some of the more robust tests in the repo so you can look there for examples of how to use storybook
-- Maybe a bit OCD but sort your props, imports and style properties alphabetically. It's just nice on the eyes.
 
 ### Tests
 - In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
