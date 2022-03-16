@@ -1,5 +1,6 @@
 We use `prettier` for code formatting. It should auto format on save. If it's not, make sure you set it as your default formatter.
-We use storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
+We use `eslint` for code quality. You shouldn't need to do anything here but if it complains, you can run `npm run lint` and it should auto fix most things.
+We use Storybook for testing and Chromatic for snapshot validations. All tests need to work without connection to real endpoints so make sure you've got mock data in the `MockAdapter`.
 
 ### File divisions
 - Component in one file (`MyComponent.tsx`)
@@ -29,3 +30,9 @@ A few general patterns we follow in the code
 - If for some reason you still need a custom color. Please add it as a constant in the `Palette.ts` file so it's in one place and we can audit the app at some point.
 - Test decorators can be used to wrap all the components in a test file so you don't have to copy over and over. Currently, `CardboardList` and [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) have some of the more robust tests in the repo so you can look there for examples of how to use storybook
 - Maybe a bit OCD but sort your props, imports and style properties alphabetically. It's just nice on the eyes.
+
+### Tests
+- In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
+- Every component should have a story no matter how small.
+- Every story will get a baseline visual test through Chromatic, you'll have to accept changes to the baseline when you raise the PR.
+- If you want particular conditions to get a snapshot test added, you can use the `play` feature to orchestrate interactions with the UI. See [ADT3DSceneBuilder.Bheaviors.stories.tsx](https://github.com/microsoft/iot-cardboard-js/blob/db9f76557126594f550166985cb02da94ccbce64/src/Components/ADT3DSceneBuilder/ADT3DSceneBuilder.Behaviors.stories.tsx) for examples of what you can do here.
