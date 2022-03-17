@@ -11,7 +11,7 @@ And in your secrets.user.js make sure you have the same `redirectUri`
             authority: 'AUTHORITY_PLACEHOLDER',
             clientId: 'CLIENTID_PLACEHOLDER',
             scope: 'SCOPE_PLACEHOLDER',
-            redirectUri: '**REDIRECTURI_PLACEHOLDER**',
+            redirectUri: 'adtexplorer-tsi-local.azurewebsites.net',
         }
     },
 ```
