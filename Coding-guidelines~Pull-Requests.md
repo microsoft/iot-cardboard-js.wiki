@@ -1,0 +1,3 @@
+When creating a PR. Please make sure to fill out the full template provided there. That helps ensure reviewers will have the right context to complete the review efficiently. Screenshots and directions for which stories should be used to view the changes are also very helpful. 
+
+In addition, when merging your PR, make sure you update the commit title following the guidelines documented in [Continuous Delivery](./Continuous-delivery) so that the package will get published with an appropriate version number. If you don't add the right naming, it will skip the publish and your changes will not be available in the npm feed.
