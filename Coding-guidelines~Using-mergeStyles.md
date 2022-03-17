@@ -114,3 +114,23 @@ export interface ICardStyles {
 ```
 
 The next thing you might notice is that each property is actually an array. So this is where things get interesting. You can either pass the IStyle directly to the property OR you can pass an Array of things. If you pass a string, that is used as the class name we defined earlier with the `classNames` object. If you pass multiple objects then they get combined. You can see a complex example of this notation in the Fluent UI code base for the [Pivot control](https://github.com/microsoft/fluentui/blob/3dbb57b1e6940df2d4039f61a35d961bcb8560c3/packages/react/src/components/Pivot/Pivot.styles.ts). For our purposes, we will always pass the name and an object. Note: you would mostly want to use the additional objects to conditionally style something based on the props passed in.
+
+
+### Consumption
+So once we define the styles, how do we use them? We call the function we exported from our `.styles` file and give it the theme if needed.
+Then you just use it like you would a class name from SCSS by passing it to the component using the `className` prop. This prop is available on both native DOM elements as well as Fluent controls.
+
+```jsx
+const theme = useTheme();
+const customStyles = getStyles(theme);
+return (
+    <>
+      <div
+        className={customStyles.primaryText}
+        title={textPrimary}
+      >
+        My content
+      </div>
+   </>
+);
+```
