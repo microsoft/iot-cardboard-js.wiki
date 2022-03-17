@@ -6,6 +6,7 @@
   * Coding guidelines
     * [Style & patterns](./Coding-guidelines~Style-guide-&-patterns)
     * [Styling components](./Coding-guidelines~Using-mergeStyles)
+    * [Pull requests](./Coding-guidelines~Pull-Requests)
     * [SVG imports](./Coding-guidelines~SVG-imports)
     * [Schema management](./Coding-guidelines~Schema-management)
   * [Maintaining wiki](./Maintaining-wiki)
