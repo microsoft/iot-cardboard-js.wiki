@@ -2,8 +2,13 @@
 This project is developed using Storybook - an open source tool for building UI components in isolation.  Our [hosted storybook](https://main--601c6b2fcd385c002100f14c.chromatic.com) showcases the current library of **iot-cardboard-js** components.  [Learn more about Storybook](https://storybook.js.org/).
 > Note: Stories which require authentication or API interaction can be found in the local development storybook. 
 
+## Things to install
+- node - 14.19 - [download](https://nodejs.org/download/release/v14.19.0/)
+- npm - 8.3.1 - (upgrade from default v6 that comes with node using `npm install -g npm@8.3.1`)
+- git - https://git-scm.com/download
+
 ## Setting up local development
-1. Install node (see [Node version](https://github.com/microsoft/iot-cardboard-js/wiki/Environment-setup#node-version))
+1. Install the above dependencies
 1. Clone this repository.
 2. Open this project in VS code
 3. Install the [recommended VS Code extensions](#recommended-vs-code-extensions)
@@ -16,10 +21,10 @@ This project is developed using Storybook - an open source tool for building UI 
 
 > Note: If you have any questions about setting up your hosts file, configuring your development secrets, or any other local development setup issues, please post in the Q&A forum [here](https://github.com/microsoft/iot-cardboard-js/discussions/categories/q-a)
 
-## Node version
-We currently use the following versions
-- node - 14.19 - [download](https://nodejs.org/download/release/v14.19.0/)
-- npm - 8.3.1 - (upgrade from default v6 that comes with node using `npm install -g npm@8.3.1`)
+## Setup git
+If you haven't used git on your machine run these commands in your console so you can contribute.
+`git config --global user.name "<First> <Last>"`
+`git config --global user.email "<email>@microsoft.com"`
 
 ## Important npm scripts
 |Command (prefix with `npm run`)|Effect|
