@@ -3,6 +3,7 @@ This project is developed using Storybook - an open source tool for building UI 
 > Note: Stories which require authentication or API interaction can be found in the local development storybook. 
 
 ## Setting up local development
+1. Install node (see [Node version](https://github.com/microsoft/iot-cardboard-js/wiki/Environment-setup#node-version))
 1. Clone this repository.
 2. Open this project in VS code
 3. Install the [recommended VS Code extensions](#recommended-vs-code-extensions)
