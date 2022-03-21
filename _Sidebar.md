@@ -4,7 +4,7 @@
   * [Design patterns](./Design-patterns)
   * [Continuous delivery](./Continuous-delivery)
   * Coding guidelines
-    * [Style & patterns](./Coding-guidelines~Style-guide-&-patterns)
+    * [Styles & patterns](./Coding-guidelines~Style-guide-&-patterns)
     * [Styling components](./Coding-guidelines~Using-mergeStyles)
     * [Pull requests](./Coding-guidelines~Pull-Requests)
     * [SVG imports](./Coding-guidelines~SVG-imports)
