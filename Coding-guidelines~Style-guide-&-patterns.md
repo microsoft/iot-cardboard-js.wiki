@@ -72,6 +72,12 @@ const LOC_KEYS = {
 </Text>
 ```
 
+### Theming & error handling
+To get theming and error boundaries you should use `<BaseComponent>` ([here](https://github.com/microsoft/iot-cardboard-js/blob/82595254df1b4834df99c7b1040d3b1467b0693a/src/Components/BaseComponent/BaseComponent.tsx#L11)).
+All components at the root of the `Components` folder should be wrapped in this HOC which provides the Theming & Localization providers used by fluent as well as the SCSS variables needed for styling.
+The `<BaseComponent>` will also provide an error boundary around the control to encapsulate errors. In addition, it can handle loading states as well if the optional props are provided.
+One example of using `<BaseComponent>` is [SceneList](https://github.com/microsoft/iot-cardboard-js/blob/c8151a8d2e8699ca077d692c02a99ec40b2d6312/src/Components/SceneList/SceneList.tsx#L253)
+
 ### Tests
 - In storybook, name your test starting with `Mock` if you have it with mock data and there is a connected version. Ex: `Mock 3D Builder` vs `ADT 3D Builder`
 - File names - include `local` for stories that talk to real data
