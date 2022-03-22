@@ -8,9 +8,9 @@ We use Storybook for testing and Chromatic for snapshot validations. All tests n
 - Adapters - data connectors
 - Components - React components
 - Cards - older react components [deprecated]
-- Models - types and constants for 3D models and the JSON files for 3D
+- Models - classes, constants, contexts, hooks, services, & types
 - Pages - the high level apps/pages that we export to consumers
-- Resources - localization
+- Resources - localization & static files
 - Theming - color palettes and theme definitions
 
 Under Components, the root files should be the component that is used in the app. Any subcomponents that are very specific to your component should go in an `Internals` folder. Look at [ADT3DSceneBuilder](https://github.com/microsoft/iot-cardboard-js/blob/3f82c72f133217d933c89913a6156cedc1f8c016/src/Components/ADT3DSceneBuilder) as an example since it's a pretty big component.
