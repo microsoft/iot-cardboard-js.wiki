@@ -15,7 +15,7 @@ This project is developed using Storybook - an open source tool for building UI 
 4. Add `127.0.0.1 <your_callback_url>` to your hosts file.  A valid callback URL is required for auth tokens in local development.
     - Windows `hosts` file path: `C:\Windows\System32\drivers\etc`
     - Mac `hosts` file path: `/etc/hosts`
-5. `npm install` to install this project's dependencies
+5. `npm ci` to install this project's dependencies
 7.  Create a `secrets.user.js` file in the `.storybook/` folder using the [`secrets.placeholder.js`](.storybook/secrets.placeholder.js) file as a template.
 8. `npm run storybook` starts the local development storybook.  Navigate to the callback URL you entered in the `secrets.user.js` file to see the development storybook!
 
