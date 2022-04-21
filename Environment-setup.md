@@ -31,7 +31,7 @@ If you haven't used git on your machine run these commands in your console so yo
 |----|-------|
 |`build`|Bundles library with rollup.js|
 |`storybook`|Starts Storybook UI component explorer|
-|`generate <card_name>`|Creates template files for new card|
+|`generate <component_name>`|Creates template files for new component|
 |`test`| Run jest test suite|
 |`test:watch`| Run tests in hot-reloading *watch* mode|
 |`lint`| Formats code to conform to *prettier* and *stylelint* format|
