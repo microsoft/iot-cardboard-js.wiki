@@ -1,14 +1,15 @@
   * [Home](./Home)
   * [Environment setup](./Environment-setup)
-    * [Using real data locally](./Environment-setup~Running-locally-against-real-data)
+    * [Running locally against real data](./Environment-setup~Running-locally-against-real-data)
   * [Design patterns](./Design-patterns)
   * [Continuous delivery](./Continuous-delivery)
   * Coding guidelines
-    * [Styles & patterns](./Coding-guidelines~Style-guide-&-patterns)
-    * [Styling components](./Coding-guidelines~Using-mergeStyles)
-    * [Pull requests](./Coding-guidelines~Pull-Requests)
+    * [Component templates](./Coding-guidelines~Component-templates)
+    * [Pull Requests](./Coding-guidelines~Pull-Requests)
     * [SVG imports](./Coding-guidelines~SVG-imports)
     * [Schema management](./Coding-guidelines~Schema-management)
+    * [Style guide & patterns](./Coding-guidelines~Style-guide-&-patterns)
+    * [Using mergeStyles](./Coding-guidelines~Using-mergeStyles)
   * [Maintaining wiki](./Maintaining-wiki)
 
 
