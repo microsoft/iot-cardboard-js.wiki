@@ -1,6 +1,6 @@
 This project uses [github-wiki-sidebar](https://github.com/adriantanasa/github-wiki-sidebar) to auto-generate a custom multi-level sidebar for the wiki.
 
-Wiki pages which include a `~` will be broken grouped.  For example, the pages:
+Wiki pages which include a `~` will be grouped.  For example, the pages:
 
 `Coding guidelines~SVG imports`
 
