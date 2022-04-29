@@ -16,7 +16,7 @@ This project is developed using Storybook - an open source tool for building UI 
     - Windows `hosts` file path: `C:\Windows\System32\drivers\etc`
     - Mac `hosts` file path: `/etc/hosts`
 5. `npm ci` to install this project's dependencies
-7.  Create a `secrets.user.js` file in the `.storybook/` folder using the [`secrets.placeholder.js`](.storybook/secrets.placeholder.js) file as a template.
+7.  Create a `secrets.user.js` file in the `.storybook/` folder using the [`secrets.placeholder.js`](https://github.com/microsoft/iot-cardboard-js/blob/main/.storybook/secrets.placeholder.js) file as a template.
 8. `npm run storybook` starts the local development storybook.  Navigate to the callback URL you entered in the `secrets.user.js` file to see the development storybook!
 
 > Note: If you have any questions about setting up your hosts file, configuring your development secrets, or any other local development setup issues, please post in the Q&A forum [here](https://github.com/microsoft/iot-cardboard-js/discussions/categories/q-a)
