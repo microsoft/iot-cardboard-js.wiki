@@ -27,4 +27,4 @@ That's it!  Assuming you've set everything up correctly, you should see a viewer
 
 ![image](https://user-images.githubusercontent.com/4854357/169178947-f4a368b1-5b9e-4b86-bae5-a9418c6a007c.png)
 
-Please let us know if you are hitting issues working with embedding the component by filing an Issue in the repo, and we'd be happy to help debug what you're seeing, and improve the content!
+Please let us know if you are hitting issues working with embedding the component by [filing an Issue](https://github.com/microsoft/iot-cardboard-js/issues/new?assignees=&labels=bug+%3Abug%3A&template=bug-report.md&title=), and we'd be happy to help debug what you're seeing, and improve the content!
